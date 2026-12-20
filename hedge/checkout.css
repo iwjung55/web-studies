@@ -1,0 +1,173 @@
+.pay [hidden]{display:none!important}
+.pay{font-size:16px;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.pay header{min-height:78px;padding-block:18px}
+.pay .back-home{font-size:15px;gap:8px;flex:none}
+.pay main{width:min(88vw,1060px);margin:0 auto 56px}
+.pay .notice{margin:25px 0 40px;display:flex;gap:12px;align-items:center;font-size:15px;padding-block:14px;border-block:1px solid var(--hair)}
+.pay .notice span{margin-left:auto}
+.pay .layout{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(40px,7vw,104px);align-items:start}
+.pay .steps{display:flex;list-style:none;gap:22px;padding:0;margin:0;font-size:14px}
+.pay .steps li{padding:0 0 4px;border-bottom:2px solid transparent}
+.pay [aria-current]{font-weight:750;border-bottom-color:currentColor!important}
+.pay h1{font-size:clamp(40px,4.25vw,60px);line-height:1.04;letter-spacing:-.035em;margin:25px 0;text-wrap:balance}
+.pay h1:focus{outline:none}
+.pay p{max-width:46ch}
+.pay fieldset{margin:0;border:0;padding:0;min-width:0}
+.pay legend{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+.pay .item,.pay .method,.pay .host-link{display:flex;align-items:center;gap:16px;padding:19px 8px;border-top:1px solid var(--hair)}
+.pay .item{cursor:pointer}
+.pay .item strong,.pay .host-link strong{margin-left:auto;flex:none}
+.pay .item:has(:checked){background:color-mix(in srgb,var(--soft) 55%,var(--bg))}
+.pay input{appearance:none;flex:none;width:20px;height:20px;border:1.5px solid currentColor;border-radius:50%;margin:0 0 0 5px;display:grid;place-items:center;background:var(--bg);color:var(--ink);cursor:pointer}
+.pay input:checked:before{content:'';background:currentColor;width:12px;height:12px;border-radius:50%}
+.pay .item:has(:focus-visible){outline:3px solid;outline-offset:2px}
+.pay small{display:block;font-size:14px;line-height:1.4;margin-top:3px}
+.pay .counter,.pay .counter div,.pay .row{display:flex;align-items:center;justify-content:space-between;gap:14px}
+.pay .counter{font-weight:650;padding-top:16px;border-top:1px solid var(--hair)}
+.pay .counter button{border:1px solid;border-radius:var(--radius);width:44px}
+.pay button:disabled{opacity:.45;cursor:default;transform:none}
+.pay #qty{min-width:2ch;text-align:center}
+.pay aside{background:var(--soft);color:var(--ink);border-radius:min(var(--radius),20px);overflow:hidden}
+.pay .shot{height:clamp(138px,14vw,200px)}
+.pay .ticket{padding:clamp(24px,2.5vw,36px)}
+.pay h2{font-size:clamp(27px,2.5vw,36px);line-height:1.06;margin-bottom:19px}
+.pay .row{align-items:baseline;font-size:15px}
+.pay .total{border-top:1px dashed currentColor;padding-top:14px;margin:22px 0;line-height:1.2;font-size:17px}
+.pay .total strong{font-size:28px;letter-spacing:-.035em}
+.pay aside button{width:100%}
+.pay .fine{margin-top:18px;text-align:center;font-size:13px}
+.pay .method{margin-top:24px;border-bottom:1px solid var(--hair);padding-left:0}
+.pay .method svg{width:30px;height:30px}
+.pay #edit,.pay #decline{font-size:15px;margin-top:12px;text-decoration:underline;text-underline-offset:4px}
+.pay #offline a,.pay .back-home:hover{text-decoration:underline}
+.pay .host-link{text-align:left;justify-content:space-between;padding-inline:0;flex-wrap:wrap;gap:8px;font-size:17px}
+.pay .host-link strong{font-size:14px;display:flex;align-items:center;gap:7px;text-decoration:underline;text-underline-offset:4px}
+.pay .host-link svg{transform:rotate(-45deg)}
+.pay .live h1{margin-top:0}
+.pay .live p{margin-bottom:24px}
+.pay .live .ticket p{margin:0}
+@media(hover:hover) and (pointer:fine){.pay .item:hover,.pay .host-link:hover{background:var(--soft)}}
+@media(max-width:760px){
+ .pay main{width:89vw;margin-bottom:26px}
+ .pay header{min-height:68px;padding-block:12px}
+ .pay .back-home{font-size:14px;gap:5px}
+ .pay .layout{display:block}
+ .pay .notice{display:grid;grid-template-columns:22px 1fr;gap:2px 8px;margin:12px 0 20px;font-size:14px;padding-block:10px}
+ .pay .notice span{grid-column:2;margin:0;font-size:13px}
+ .pay .steps{gap:19px;font-size:13px}
+ .pay h1{margin:14px 0 20px;font-size:clamp(32px,9vw,42px)}
+ .pay .item{gap:10px;padding:12px 5px;font-size:15px}
+ .pay small{font-size:13px}
+ .pay aside{margin-top:22px}
+ .pay .shot{display:none}
+ .pay .ticket{padding:20px}
+ .pay .total{margin:14px 0;padding-top:12px}
+ .pay .total strong{font-size:23px}
+ .pay .fine{margin-top:14px}
+ .pay h2{font-size:25px;margin-bottom:12px}
+ .pay .cta{gap:10px;padding:12px;min-height:48px}
+ .pay .method{margin-top:14px}
+ .pay .brand{min-width:0}
+}
+@media(forced-colors:active){.pay input{appearance:auto}}
+.pay .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.pay #filters{display:flex;gap:6px 10px;flex-wrap:wrap;position:sticky;top:0;background:var(--bg);padding-block:8px;z-index:4}
+.pay #filters button{font-size:15px;line-height:1.1;padding:8px 14px;border-radius:min(var(--radius),22px);border:1px solid var(--hair);transition:background .14s,color .14s}
+.pay #filters [aria-pressed=true],.pay .on .add[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.pay .on .add[aria-pressed=true] svg{transform:rotate(45deg)}
+.pay .group h2{font-size:24px;margin:26px 0 13px;letter-spacing:-.02em}
+.pay .group:last-child{padding-bottom:15px}
+.pay .dish{display:flex;justify-content:space-between;align-items:center;gap:12px;border-top:1px solid var(--hair);padding:18px 0;scroll-margin:156px 0 105px}
+.pay .dish b{font-size:18px;line-height:1.28;display:block}
+.pay .dish small{margin:5px 0 0;max-width:36ch;text-wrap:pretty}
+.pay .price{display:block;font-size:15px;font-weight:650;margin-top:6px}
+.pay .price:empty{display:none}
+.pay .adjust,.pay .line-actions{display:flex;align-items:center;gap:2px;flex:none}
+.pay .adjust button,.pay .line-actions button{border-radius:min(24px,var(--radius));gap:4px;font-size:15px;min-width:44px}
+.pay .adjust button{border:1px solid var(--ink);background:var(--bg);font-weight:bold}
+.pay .adjust svg{height:18px;width:18px}
+.pay .adjust .add{padding-inline:13px}
+.pay .amount{font-size:16px;font-weight:bold;text-align:center;min-width:23px}
+.pay .on .add:not([aria-pressed]){background:var(--accent);border-color:transparent;color:var(--btn);padding:0}
+.pay .on .add:not([aria-pressed]) span{display:none}
+.pay #empty,.pay #explain,.pay #none{font-size:15px;margin-top:9px}
+.pay #empty{max-width:29ch;line-height:1.45}
+.pay #showall,.pay .line-actions button:last-child{font-size:14px;text-decoration:underline;text-underline-offset:3px;margin-left:auto}
+.pay .line-actions button{width:auto;flex:none;min-height:44px;font-size:22px}
+.pay .entry+.entry{border-top:1px solid var(--hair);padding-top:10px}
+.pay .entry .row b{flex:none}
+.pay .entry .row{align-items:flex-start}
+.pay .entry{padding-bottom:4px}
+.pay .line-actions{gap:8px}
+.pay .line-actions button:not(:last-child){border:1px solid var(--hair)}
+.pay .line-actions:has(button:not([hidden]):first-child){margin:8px 0 10px}
+.pay .row.total{flex-wrap:wrap;margin-top:12px}
+.pay .ticket h2{margin-bottom:14px}
+.pay #mobile{display:none}
+.pay #find{appearance:auto;display:block;border:1px solid var(--ink);width:100%;height:48px;padding:0 12px;cursor:text;font:inherit;font-size:16px;margin:0 0 6px;border-radius:8px}
+.pay #find::placeholder{color:inherit;opacity:.85}
+.pay #find:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.pay button{scroll-margin:140px 0 108px}
+.pay .ticket .cta{justify-content:space-between;text-align:left;gap:10px}
+.pay .ticket .cta svg{flex:none}
+.pay #actions{min-width:0}
+.pay .notice{margin-bottom:30px}
+.pay h1{margin-bottom:16px}
+.pay #actions #filters button:focus-visible,.pay .adjust button:focus-visible{outline-color:var(--ink);outline-offset:2px}
+@media(min-width:761px) and (min-height:590px){
+ .pay[data-state=choose] aside{position:sticky;top:20px}
+ .pay[data-state=choose] #lines{max-height:clamp(134px,calc(100dvh - 525px),460px);overflow:auto;overscroll-behavior:contain}
+ .pay[data-state=choose] #lines:has(.entry:not([hidden])){padding:4px 8px;margin-inline:-8px}
+ .pay[data-state=choose] .shot{height:clamp(80px,17vh,168px)}
+}
+@media(hover:hover) and (pointer:fine){
+ .pay .adjust button:not([disabled]):hover,.pay #filters button:not([aria-pressed=true]):hover{background:var(--ink);color:var(--bg)}
+ .pay .adjust button:hover svg{transform:scale(1.08)}
+}
+@media(max-width:960px){
+ .pay .layout{gap:30px}
+ .pay #filters{gap:6px}
+ .pay #filters button{font-size:14px;padding-inline:10px}
+ .pay .dish b{font-size:16px}
+ .pay .dish{padding:14px 0}
+ .pay .ticket .cta{padding-inline:14px}
+}
+@media(max-width:760px){
+ .pay[data-state=choose] main{padding-bottom:calc(80px + env(safe-area-inset-bottom))}
+ .pay .notice{margin-bottom:18px}
+ .pay .group h2{font-size:22px;margin:16px 0 10px}
+ .pay #next{position:fixed;z-index:6;inset:auto 0 0;display:flex;justify-content:space-between;align-items:center;gap:12px;background:var(--bg);color:var(--ink);padding:12px 5.5vw calc(15px + env(safe-area-inset-bottom));border-top:1px solid var(--hair);box-shadow:0 -6px 24px #0000000a}
+ .pay #review{flex:0 1 60%;max-width:260px;justify-content:center;gap:12px}
+ .pay #mobile{display:grid;line-height:1.2;gap:3px;font-size:13px}
+ .pay #sum{font-size:20px;font-weight:750}
+ .pay .ticket #next .cta:disabled{opacity:1;background:var(--soft);color:var(--ink);box-shadow:none}
+ .pay .adjust .add{padding-inline:11px}
+ .pay #filters{gap:6px}
+ .pay #filters button{font-size:14px;padding:7px 10px}
+ .pay .entry .row{font-size:16px}
+ .pay .entry .line-actions{margin-bottom:6px}
+ .pay #reviewing #edit{margin-top:6px}
+ .pay #reviewing+div{margin-top:0}
+ .pay .info{min-width:0}
+ .pay #filters:has(button:nth-child(5)) button{font-size:13px;padding-inline:8px}
+ .pay .notice span{font-size:13px}
+}
+@media(max-width:370px){
+ .pay #filters{gap:4px}
+ .pay #filters:has(button:nth-child(5)) button{font-size:12px;padding-inline:6px}
+ .pay .dish{gap:6px}
+ .pay .adjust{gap:0}
+ .pay .ticket #review{font-size:14px;padding:10px;gap:6px}
+ .pay #sum{font-size:17px}
+ .pay .dish b{font-size:15px}
+}
+@media(max-height:500px){.pay #filters{position:static}.pay #next{padding-block:6px}}
+@media(prefers-reduced-motion:reduce){.pay *{transition:none!important;animation:none!important}}
+.pay #skipCart:not(:focus){position:absolute;clip-path:inset(50%);height:1px;min-height:0;width:1px;overflow:hidden;white-space:nowrap}
+.pay #skipCart:focus{background:var(--ink);color:var(--bg);padding:10px}
+.pay .group .dish:has(button:focus-visible){outline:1px solid var(--hair)}
+.pay .ticket #review:disabled{opacity:1;color:var(--ink);background:transparent;box-shadow:none;border:1px dashed var(--hair)}
+.pay .ticket #review:disabled svg{display:none}
+.pay .adjust button,.pay .adjust .amount{transition:background-color .14s,color .14s,transform .15s}
+.pay .line-actions button:focus-visible{outline-offset:0}
+@media(max-width:760px){.pay #next #review:disabled{background:var(--soft);border-color:transparent}.pay .dish .adjust .amount{min-width:26px}}
